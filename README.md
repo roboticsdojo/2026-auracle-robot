@@ -251,7 +251,7 @@ The same commands for teleop, SLAM and navigation apply for the simulation.
 
 ## Known limitations
  
-- The rear-right motor is weak going forward, which caps the whole robot at about 0.16 m/s until it is replaced.
+- The rear-right motor is weak going forward, which caps the whole robot at about 0.16 m/s
 - The waste classifier is only about 50 % accurate on clean test photos and about 31-35 % per frame on simulated screen photos. Fine-tune it on frames captured from the real screen (`save_dir:=...` on the detector) before relying on it.
 - Left turns are the weakest manoeuvre (weak left-front motor).
 
