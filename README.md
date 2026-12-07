@@ -1,6 +1,8 @@
 # Auracle
 This repository contains code for Auracle, an autonomous waste-sorting robot built for the Robotics Dojo Competition 2026 (theme: Autonomous Waste Management). A camera reads a waste class (metal, organic or plastic) off a screen, and the robot navigates to the matching loading region, collects the item, and delivers it to the matching offload region.
 
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-07 at 12 07 53 PM" src="https://github.com/user-attachments/assets/d04c1771-2958-44f0-9697-f4a12580293b" />
+
 **Features**
 - ROS 2 Jazzy, Raspberry Pi on the robot, laptop/PC (WSL or Linux) for RViz and teleop
 - Arduino Nano firmware for motors, encoders and IMU
